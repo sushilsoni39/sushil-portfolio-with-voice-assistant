@@ -1,0 +1,7 @@
+{
+  "name": "Sushil's Voice Assistant",
+  "description": "A conversational AI agent for Sushil Kumar's portfolio, capable of answering questions and collecting contact details.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
