@@ -18,7 +18,8 @@ import {
   Cpu,
   Database,
   Cloud,
-  Layers
+  Layers,
+  Phone
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import VoiceAgent from './components/VoiceAgent';
@@ -246,6 +247,12 @@ export default function App() {
                 className="px-8 py-4 bg-black text-white rounded-full font-bold hover:scale-105 transition-transform flex items-center gap-2"
               >
                 <Mail className="w-5 h-5" /> Say Hello
+              </a>
+              <a 
+                href="tel:+919631713085" 
+                className="px-8 py-4 bg-zinc-900 text-white rounded-full font-bold hover:scale-105 transition-transform flex items-center gap-2"
+              >
+                <Phone className="w-5 h-5" /> +91 9631713085
               </a>
               <button 
                 onClick={() => setIsVoiceAgentOpen(true)}
